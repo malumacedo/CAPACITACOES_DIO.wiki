@@ -1,1 +1,1 @@
-Welcome to the SCRUM_DIO wiki!
+Aqui você encontrará alguns materiais de estudo.
